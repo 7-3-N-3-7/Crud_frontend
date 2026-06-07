@@ -258,7 +258,6 @@ function App() {
   // Execute API Request
   const executeRequest = async () => {
     if (!metadata || !metadata[selectedResource]) return;
-    const resInfo = metadata[selectedResource];
     
     // Client-side validation for ID-based operations
     const needsId = (selectedOp === 'GET_BY_ID' || selectedOp === 'PUT' || selectedOp === 'DELETE');
